@@ -1,9 +1,9 @@
 cask "compose" do
   arch arm: "aarch64", intel: "universal"
 
-  version "0.0.1-alpha.24"
-  sha256 arm:   "e2c6482c56cab01ba7138d776f7b2ea34b98c705c428cc9f400889aa019e5c9f",
-         intel: "07a23a5a01c858ba4d1b8096f77dd4ea8de70d0bbdf9358dc1f1fcdd7a47c3e6"
+  version "0.0.1-alpha.26"
+  sha256 arm:   "eb7aeea1ae624f26bb37d5e30aad9bcf145d4599ca657a6c868cdf71f3eafae3",
+         intel: "519c03ab6bc986b7814e9ddbb774429b354fc64ed8d3765861f7141708aee50f"
 
   url "https://github.com/getlatentic/compose/releases/download/v#{version}/Compose_#{version}_#{arch}.dmg"
   name "Compose"
