@@ -1,9 +1,9 @@
 cask "compose" do
   arch arm: "aarch64", intel: "universal"
 
-  version "0.0.1-alpha.26"
-  sha256 arm:   "eb7aeea1ae624f26bb37d5e30aad9bcf145d4599ca657a6c868cdf71f3eafae3",
-         intel: "519c03ab6bc986b7814e9ddbb774429b354fc64ed8d3765861f7141708aee50f"
+  version "0.0.1-alpha.27"
+  sha256 arm:   "0d190262e9109680c3cafc7748dab443758a94e7cf3c8a807ff2faa5c832f1f9",
+         intel: "b3c08f8d053a1a2e3e3f32079dd05cba1ae3a175ed56eaac10dfe3449702ef2c"
 
   url "https://github.com/getlatentic/compose/releases/download/v#{version}/Compose_#{version}_#{arch}.dmg"
   name "Compose"
@@ -19,6 +19,7 @@ cask "compose" do
   auto_updates true
 
   app "Compose.app"
+  binary "#{appdir}/Compose.app/Contents/MacOS/compose"
 
   zap trash: [
     "~/Library/Application Support/ai.latentic.compose",
